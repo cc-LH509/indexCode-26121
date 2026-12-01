@@ -1,0 +1,9 @@
+# Author-created synthetic geometries; dense object IDs 0..7.
+POINT (0 0)
+POINT (10 10)
+LINESTRING (-1 0, 1 0)
+POINT (1 1)
+POLYGON ((4 4, 6 4, 6 6, 4 6, 4 4))
+LINESTRING (8 8, 12 12)
+POINT (-8 -8)
+POINT (20 20)
